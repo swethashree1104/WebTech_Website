@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Heartfelt Creations</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+
+<header class="main-header">
+
+  <div class="logo-container">
+
+    <!-- Small college logo -->
+    <img src="Images/vitapnewlogot.png" alt="College Logo" class="college-logo">
+
+    <!-- Website name (main brand) -->
+    <div class="brand-name">Heartfelt Creations</div>
+
+  </div>
+
+  <input type="text" id="searchBar" placeholder="Search your art..."
+         onkeyup="searchProducts()">
+
+  <nav>
+    <a href="product.html">🛍 Shop</a>
+    <a href="cart.html">🛒 Cart (<span id="count">0</span>)</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+</header>
+
+<!-- LOGIN FORM -->
+
+<div class="login-container">
+
+  <h2>Login to Continue 💜</h2>
+
+  <form onsubmit="return validateLogin()">
+
+    <input type="text" id="email" placeholder="Enter your email" required>
+
+    <input type="password" id="password" placeholder="Enter your password" required>
+
+    <button type="submit">Login</button>
+
+  </form>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Heartfelt Creations | Handmade with 💜</p>
+</footer>
+
+</body>
+</html>

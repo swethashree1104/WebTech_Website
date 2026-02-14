@@ -1,0 +1,258 @@
+/* ================= RESET ================= */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background: #ffffff;
+}
+
+
+/* ================= HEADER ================= */
+
+.main-header{
+  background: #e18891;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 50px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+
+/* ===== LOGO + BRAND ===== */
+
+.logo-container{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* College Logo */
+.college-logo{
+  width: 80px;            
+  height: 80px;
+  object-fit: contain;
+  filter: brightness(0); 
+}
+
+/* Brand Name */
+.brand-name{
+  font-size: 34px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  font-family: 'Poppins', cursive;
+}
+
+
+/* ================= SEARCH BAR ================= */
+
+.main-header input{
+  width: 40%;
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+
+/* ================= NAV LINKS ================= */
+
+.main-header nav a{
+  margin-left: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.main-header nav a:hover{
+  color: #ffe4e1;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+  background: #e18891;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+
+/* ================= PAGE TITLES ================= */
+
+.page-title{
+  text-align: center;
+  margin: 35px 0;
+  font-size: 28px;
+  color: #444;
+  font-weight: 600;
+}
+
+
+/* ================= GALLERY ================= */
+
+.gallery{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 20px 60px;
+}
+
+.item{
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.item:hover{
+  transform: translateY(-6px);
+}
+
+.item img{
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.item h3{
+  margin-top: 10px;
+}
+
+.item p{
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.item button{
+  margin-top: 10px;
+  padding: 9px 18px;
+  border: none;
+  background: #e18891;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.item button:hover{
+  background: #d46a76;
+}
+
+
+/* ================= CART PAGE ================= */
+
+.cart-container{
+  padding: 40px;
+  text-align: center;
+}
+
+.cart-box{
+  background: #ffffff;
+  margin: 15px auto;
+  padding: 15px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cart-box button{
+  background: #e18891;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.shop-btn{
+  margin-top: 20px;
+  padding: 11px 22px;
+  background: #e18891;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+/* ================= LOGIN PAGE ================= */
+
+.login-container{
+  width: 350px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.login-container input{
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-container button{
+  width: 100%;
+  padding: 12px;
+  background: #e18891;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.login-container button:hover{
+  background: #d46a76;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 768px){
+
+  .main-header{
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .main-header input{
+    width: 90%;
+  }
+
+  .brand-name{
+    font-size: 26px;
+  }
+
+  .college-logo{
+    width: 42px;
+    height: 42px;
+  }
+
+  .gallery{
+    padding: 20px;
+  }
+
+}

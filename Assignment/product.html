@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop | Heartfelt Creations</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+
+<header class="main-header">
+
+  <div class="logo-container">
+
+    <!-- Small college logo -->
+    <img src="Images/vitapnewlogot.png" alt="College Logo" class="college-logo">
+
+    <!-- Website name (main brand) -->
+    <div class="brand-name">Heartfelt Creations</div>
+
+  </div>
+
+  <input type="text" id="searchBar" placeholder="Search your art..."
+         onkeyup="searchProducts()">
+
+  <nav>
+    <a href="product.html">🛍 Shop</a>
+    <a href="cart.html">🛒 Cart (<span id="count">0</span>)</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+</header>
+
+
+
+<h2 class="page-title">Shop Our Artworks 🛍</h2>
+
+<div class="gallery">
+
+  <div class="item">
+    <img src="Images/Mandala Art.png">
+    <h3>Mandala Art</h3>
+    <p>₹500</p>
+    <button onclick="addToCart('Mandala Art',500)">Add to Cart</button>
+  </div>
+
+  <div class="item">
+    <img src="Images/Rasin Art.png">
+    <h3>Resin Art</h3>
+    <p>₹900</p>
+    <button onclick="addToCart('Resin Art',900)">Add to Cart</button>
+  </div>
+
+  <div class="item">
+    <img src="Images/Crochet Art.png">
+    <h3>Crochet</h3>
+    <p>₹400</p>
+    <button onclick="addToCart('Crochet',400)">Add to Cart</button>
+  </div>
+
+  <div class="item">
+    <img src="Images/Glass Painting.png">
+    <h3>Glass Painting</h3>
+    <p>₹750</p>
+    <button onclick="addToCart('Glass Painting',750)">Add to Cart</button>
+  </div>
+
+  <div class="item">
+    <img src="Images/Name Frame.png">
+    <h3>Name Frame</h3>
+    <p>₹799</p>
+    <button onclick="addNameFrame()">Add to Cart</button>
+  </div>
+
+  <div class="item">
+    <img src="Images/Custom.png">
+    <h3>Custom Gift</h3>
+    <p>₹1499</p>
+    <button onclick="addCustomGift()">Add to Cart</button>
+  </div>
+
+</div>
+
+
+<footer>
+  <p>© 2025 Heartfelt Creations | Handmade with 💜</p>
+</footer>
+
+</body>
+</html>
